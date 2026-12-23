@@ -30,7 +30,6 @@ def run_agent(project: Path, prompt: str, label: str) -> str:
         "codex", "exec",
         "--cd", str(project),
         "--sandbox", "workspace-write",
-        "--ask-for-approval", "never",
         prompt,
     ]
     print(f"\n{'=' * 16} {label} {'=' * 16}", flush=True)
